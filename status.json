@@ -1,68 +1,68 @@
 {
- "verificado_em": "2026-12-14T03:58:45Z",
+ "verificado_em": "2026-12-14T21:36:09Z",
  "ferramentas": [
   {
    "status": "atencao",
    "detalhe": "App dormindo ou reiniciando (código Streamlit 12). Quem abrir verá a tela de acordar.",
-   "ms": 337,
+   "ms": 332,
    "id": "diagnostico-jurema",
    "nome": "Diagnóstico Territorial",
    "url": "https://diagnostico-jurema.streamlit.app/",
-   "verificado_em": "2026-12-14T03:58:45Z"
+   "verificado_em": "2026-12-14T21:36:09Z"
   },
   {
    "status": "ok",
    "detalhe": "HTTP 200",
-   "ms": 2104,
+   "ms": 2170,
    "id": "adicionalidade-hidrica",
    "nome": "Adicionalidade Hídrica",
    "url": "https://app-yurisalmonas-projects.vercel.app/analise",
-   "verificado_em": "2026-12-14T03:58:45Z"
+   "verificado_em": "2026-12-14T21:36:09Z"
   },
   {
    "status": "ok",
    "detalhe": "Serviço respondeu ok",
-   "ms": 18156,
+   "ms": 21006,
    "id": "adicionalidade-hidrica-servico",
    "nome": "Adicionalidade Hídrica — serviço de cálculo (Earth Engine)",
    "url": "https://hidrico-service-16986163936.us-central1.run.app/health",
-   "verificado_em": "2026-12-14T03:58:45Z"
+   "verificado_em": "2026-12-14T21:36:09Z"
   },
   {
    "status": "atencao",
    "detalhe": "App dormindo ou reiniciando (código Streamlit 12). Quem abrir verá a tela de acordar.",
-   "ms": 314,
+   "ms": 274,
    "id": "criacao-rppn",
    "nome": "Criação de RPPN",
    "url": "https://plataforma-rppn.streamlit.app/",
-   "verificado_em": "2026-12-14T03:58:45Z"
+   "verificado_em": "2026-12-14T21:36:09Z"
   },
   {
    "status": "ok",
    "detalhe": "HTTP 200",
-   "ms": 189,
+   "ms": 159,
    "id": "incidencia-jurema",
    "nome": "Incidência Jurema",
    "url": "https://yurisalmona.github.io/advocacy-rppn/",
-   "verificado_em": "2026-12-14T03:58:45Z"
+   "verificado_em": "2026-12-14T21:36:09Z"
   },
   {
    "status": "atencao",
    "detalhe": "App dormindo ou reiniciando (código Streamlit 12). Quem abrir verá a tela de acordar.",
-   "ms": 280,
+   "ms": 283,
    "id": "fogo-infiltracao",
    "nome": "Adicionalidade Hídrica (Fogo & Infiltração)",
    "url": "https://fogo-infiltracao.streamlit.app/",
-   "verificado_em": "2026-12-14T03:58:45Z"
+   "verificado_em": "2026-12-14T21:36:09Z"
   },
   {
    "status": "ok",
    "detalhe": "HTTP 200",
-   "ms": 167,
+   "ms": 128,
    "id": "povoado-consulta",
    "nome": "Consulta Territorial Povoado",
    "url": "https://yurisalmona.github.io/povoado-consulta/",
-   "verificado_em": "2026-12-14T03:58:45Z"
+   "verificado_em": "2026-12-14T21:36:09Z"
   },
   {
    "status": "nao_verificavel",
@@ -71,61 +71,61 @@
    "id": "povos-metricas",
    "nome": "Métricas de Resultados",
    "url": "https://povos-cerrado.streamlit.app/",
-   "verificado_em": "2026-12-14T03:58:45Z"
+   "verificado_em": "2026-12-14T21:36:09Z"
   },
   {
    "status": "ok",
    "detalhe": "HTTP 200",
-   "ms": 180,
+   "ms": 326,
    "id": "aprhic-webmap",
    "nome": "Webmap APRHIC",
    "url": "https://aprhic.cerrados.org/",
-   "verificado_em": "2026-12-14T03:58:45Z"
+   "verificado_em": "2026-12-14T21:36:09Z"
   },
   {
    "status": "ok",
    "detalhe": "HTTP 200",
-   "ms": 225,
+   "ms": 210,
    "id": "aprhic-nota",
    "nome": "Nota Técnica APRHIC",
    "url": "https://yurisalmona.github.io/aprhic-nota/",
-   "verificado_em": "2026-12-14T03:58:45Z"
+   "verificado_em": "2026-12-14T21:36:09Z"
   },
   {
    "status": "ok",
    "detalhe": "HTTP 200",
-   "ms": 145,
+   "ms": 151,
    "id": "aprhic-analise",
    "nome": "Sobreposição de Área com APRHIC",
    "url": "https://yurisalmona.github.io/aprhic-analise/",
-   "verificado_em": "2026-12-14T03:58:45Z"
+   "verificado_em": "2026-12-14T21:36:09Z"
   },
   {
    "status": "ok",
    "detalhe": "HTTP 307",
-   "ms": 416,
+   "ms": 402,
    "id": "editais",
    "nome": "Curadoria de Editais",
    "url": "https://plataforma-editais-ic.vercel.app/",
-   "verificado_em": "2026-12-14T03:58:45Z"
+   "verificado_em": "2026-12-14T21:36:09Z"
   },
   {
    "status": "ok",
    "detalhe": "HTTP 200",
-   "ms": 2475,
+   "ms": 2739,
    "id": "vereda",
    "nome": "Vereda (Gestão do IC)",
    "url": "https://vereda.cerrados.org/",
-   "verificado_em": "2026-12-14T03:58:45Z"
+   "verificado_em": "2026-12-14T21:36:09Z"
   },
   {
    "status": "atencao",
    "detalhe": "App dormindo ou reiniciando (código Streamlit 12). Quem abrir verá a tela de acordar.",
-   "ms": 352,
+   "ms": 291,
    "id": "sistema-cerrado",
    "nome": "Sistema Cerrado (Hub)",
    "url": "https://sistema-cerrado.streamlit.app/",
-   "verificado_em": "2026-12-14T03:58:45Z"
+   "verificado_em": "2026-12-14T21:36:09Z"
   }
  ]
 }
